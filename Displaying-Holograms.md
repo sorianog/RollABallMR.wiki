@@ -3,7 +3,7 @@ To display holograms in the HoloLens, the “Roll-a-ball” project had to be re
 <img src="https://i.imgur.com/lyBBR3R.png" width="640" height="480" />
 
 
-**Figure 1.** _Unity settings for AR - HoloLens build configuration (personal image).  
+**Figure 1.** _Unity settings for AR - HoloLens build configuration (personal image)._  
 
 Clicking “Build” brings up a file explorer to save the application in. A separate folder, named “App” was created to store the built application. After a successful build, the “App” folder in the Unity project will contain a “.sln” file that can be opened in Visual Studio. The built app was named “Roll A Ball - Holographic”. Once this file was opened, the HoloLens was connected to the development machine, and the project was compiled, installed, and executed onto the device. These initial setup steps are based on the information under the [“Chapter 1 - "Holo" world”](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101#chapter_1_-_.22holo.22_world), “Export the project from Unity to Visual Studio” sections in the “Holograms 101” tutorial from Windows Dev Center.  
 
