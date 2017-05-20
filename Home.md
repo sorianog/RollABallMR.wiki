@@ -7,5 +7,5 @@ To develop for the HoloLens, certain tools are required. The development machine
 [1. Displaying Holograms](https://github.com/sorianog/RollABallMR/wiki/1.-Displaying-Holograms)  
 [2. Tracking Head Movements](https://github.com/sorianog/RollABallMR/wiki/2.-Tracking-Head-Movements)  
 [3. Game Audio](https://github.com/sorianog/RollABallMR/wiki/3.-Game-Audio)  
-[4. Displaying Text](https://github.com/sorianog/RollABallMR/4.-wiki/Displaying-Text)  
-[5. Voice Commands](https://github.com/sorianog/RollABallMR/5.-wiki/Voice-Commands)
+[4. Displaying Text](https://github.com/sorianog/RollABallMR/wiki/4.-Displaying-Text)  
+[5. Voice Commands](https://github.com/sorianog/RollABallMR/wiki/5.-Voice-Commands)
